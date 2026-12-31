@@ -1,0 +1,1 @@
+g ST+SE+RT+LT /sbin/poweroff 400
